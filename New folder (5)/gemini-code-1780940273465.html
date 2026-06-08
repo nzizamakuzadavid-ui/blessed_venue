@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessed Venue Multi-Purposed Hall</title>
+    <!-- External Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link to your clean external stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Floating Social Widgets -->
+    <div class="side-socials">
+        <a href="https://www.instagram.com/blessed_venue" target="_blank" class="side-icon side-insta" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/07884485545" target="_blank" class="side-icon side-whatsapp" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Header Navigation -->
+    <header style="flex-direction: column; align-items: stretch; gap: 10px;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <ul class="nav-tabs">
+                <li class="tab-link active" onclick="switchTab('home')">Home</li>
+                <li class="tab-link" onclick="switchTab('about')">About Us</li>
+                <li class="tab-link" onclick="switchTab('events')">Events</li>
+                <li class="tab-link" onclick="switchTab('calendar-tab')">Calendar</li>
+                <li class="tab-link" onclick="switchTab('booking')">Booking Form</li>
+                <li class="tab-link" onclick="switchTab('contacts')">Contacts</li>
+                <li class="tab-link" onclick="switchTab('gallery')">Gallery</li>
+            </ul>
+            <div class="logo-placeholder" style="margin-bottom: 0;"></div>
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <ul class="nav-tabs">
+                <li class="tab-link admin-tab-btn" onclick="switchTab('admin-panel')">
+                    Administration Tab
+                    <span class="staff-subtext" id="staff-subtext-label">(LOG IN FOR STAFF ONLY)</span>
+                </li>
+            </ul>
+            <div style="width: 90px; display: flex; justify-content: center;">
+                <span style="font-size: 0.85rem; letter-spacing: 2px; font-weight: 800; color: #fff; text-shadow: 0 0 10px #d500f9; text-align: center;">BLESSED VENUE</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Keep your tab content sections here (admin-panel, home, about, events, calendar-tab, booking, contacts, gallery) exactly as they are in your code -->
+    </div>
+
+    <!-- Fullscreen Lightbox Modal Layout -->
+    <div id="gallery-lightbox" class="lightbox-modal" onclick="closeLightbox(event)">
+        <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+        <img id="lightbox-img" src="" alt="Full Screen Display">
+    </div>
+
+    <!-- Link to your clean external engine logic script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

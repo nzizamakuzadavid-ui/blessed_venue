@@ -1,0 +1,15 @@
+blessed-venue/
+│
+├── index.html                  # Your main structural layout
+├── README.md                   # Project documentation for your GitHub profile
+├── .gitignore                  # Tells GitHub which files to ignore (like OS junk)
+│
+└── assets/                     # All static assets grouped together
+    ├── css/
+    │   └── style.css           # All design, glassmorphism, and animation rules
+    │
+    ├── js/
+    │   └── main.js            # Calendar engine, tabs, and admin login logic
+    │
+    └── images/                 # (Optional) For storing images locally later
+        └── favicon.ico         # Browser tab icon
